@@ -23,8 +23,12 @@ Big thanks to Brandon Withrow for documenting and publishing this project!
   * Product Page: https://www.waveshare.com/2.8inch-DPI-LCD.htm
   * Product Wiki Page: https://www.waveshare.com/wiki/2.8inch_DPI_LCD
   * AliExpress Page: https://www.aliexpress.com/item/1005002543596064.html?spm=a2g0o.productlist.0.0.40e64e02EUYWGw&algo_pvid=5148cf31-4126-4dea-8b19-89c6ad3bcaf3&algo_exp_id=5148cf31-4126-4dea-8b19-89c6ad3bcaf3-17&pdp_ext_f=%7B%22sku_id%22%3A%2212000021074685927%22%7D
+* STL: TV Front Panel: https://www.tinkercad.com/things/bERgO3fHVbq-swanky-amur
+* STL: TV Body: https://www.tinkercad.com/dashboard
 
 # Implementation Steps
 
 ## Raspberry Pi OS and Screen Integration
+
+## 3D Print/STL
 
