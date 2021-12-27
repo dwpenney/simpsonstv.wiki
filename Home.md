@@ -6,6 +6,14 @@ This project will differ somewhat from the original because I hope to extend it 
 
 No warranty is written or implied. This project may go the way of a lot of the other projects that I start and then never follow through on :-)
 
+## Original Sources
+
+Big thanks to Brandon Withrow for documenting and publishing this project!
+
+* Source Guide: https://withrow.io/simpsons-tv-build-guide
+* Source Thingiverse STL Files: https://www.thingiverse.com/thing:4943159
+* Source Code: https://github.com/buba447/simpsonstv
+
 ## Parts List
 
 * Raspberry Pi Zero 2 W: Basic Kit: https://www.canakit.com/raspberry-pi-zero-2-w.html
