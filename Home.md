@@ -1,6 +1,6 @@
 # Introduction
 
-This is my fork/implementation of the SimpsonsTV project that appeared in Make Magazine (ref: https://www.makershed.com/products/make-magazine-volume-79-print). It _should_ contain all of the 3D files, code, and other stuff that I implemented in my Simpsons TV Project.
+This is my fork/implementation of the SimpsonsTV project that appeared in Make Magazine ([ref link](https://www.makershed.com/products/make-magazine-volume-79-print)). It _should_ contain all of the 3D files, code, and other stuff that I implemented in my Simpsons TV Project.
 
 This project will differ somewhat from the original because I hope to extend it with new or tweaked features.
 
@@ -13,6 +13,7 @@ Big thanks to Brandon Withrow for documenting and publishing this project!
 * Source Guide: https://withrow.io/simpsons-tv-build-guide
 * Source Thingiverse STL Files: https://www.thingiverse.com/thing:4943159
 * Source Code: https://github.com/buba447/simpsonstv
+* Make Magazine issue: https://www.makershed.com/products/make-magazine-volume-79-print
 
 ## Parts List
 
