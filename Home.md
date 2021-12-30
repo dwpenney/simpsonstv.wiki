@@ -29,6 +29,31 @@ Big thanks to Brandon Withrow for documenting and publishing this project!
 # Implementation Steps
 
 ## Raspberry Pi OS and Screen Integration
+* Raspberry Pi Imager -> Raspberry Pi OS 32-Bit standard
+  * CTRL+SHIFT+X: Add Network SSID + Password, SSH + password
+* Download TBDO files from Wireshare Wiki ([Link](https://www.waveshare.com/wiki/2.8inch_DPI_LCD)): https://www.waveshare.com/wiki/File:28DPIB_DTBO.zip
+  * Put TDBO files in /boot/overlays
+  * Modify config.txt file:
+    * Add: Config.txt code block from Wireshare Wiki ([Link](https://www.waveshare.com/wiki/2.8inch_DPI_LCD))
+    * Add: `display_rotate=3 #1：90；2: 180； 3: 270`
+    * Comment out: `dtoverlay=vc4-fkms-V3D`
+* Touch Rotate:
+  * `sudo apt-get install xserver-xorg-input-libinput`
+  * `sudo mkdir /etc/X11/xorg.conf.d`
+  * `sudo cp /usr/share/X11/xorg.conf.d/40-libinput.conf /etc/X11/xorg.conf.d/`
+  * `sudo vi /etc/X11/xorg.conf.d/40-libinput.conf`
+    * Find the 'libinput touchscreen catchall' section and add:
+    * `Option "CalibrationMatrix" "0 -1 1 1 0 0 0 0 1"`
+* Other Software:
+  * `sudo apt install vim`
+
 
 ## 3D Print/STL
+
+## Python Code
+* PySide Install
+  * mkdir -p ~/Projects/PiMiniTV/; cd ~/Projects/PiMiniTV.
+  * `python -m venv env`
+  * `source env/bin/activate`
+  * `pip install pyside6`
 
