@@ -52,7 +52,7 @@ Big thanks to Brandon Withrow for documenting and publishing this project!
 
 ## Python Code
 * PySide Install
-  * mkdir -p ~/Projects/PYMiniTV/; cd ~/Projects/PiMiniTV.
+  * mkdir -p ~/Projects/PYMiniTV/; cd ~/Projects/PyMiniTV.
   * `python -m venv env`
   * `source env/bin/activate`
   * `pip install pyside6`
