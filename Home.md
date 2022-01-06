@@ -46,6 +46,7 @@ Big thanks to Brandon Withrow for documenting and publishing this project!
     * `Option "CalibrationMatrix" "0 -1 1 1 0 0 0 0 1"`
 * Other Software:
   * `sudo apt install vim`
+  * `sudo apt install vlc`
 
 
 ## 3D Print/STL
